@@ -15,7 +15,7 @@ Predict car fuel efficiency (MPG) using machine learning models on the Auto MPG 
 | Model | MSE | MAE | R² Score |
 |-------|-----|-----|----------|
 | ANN | 11.98 | 2.57 | 0.765 |
-| Random Forest | - | - | - |
+| Random Forest | 5.61 | 1.71 | 0.89 |
 
 ## Key Features
 - Data preprocessing with missing value handling
